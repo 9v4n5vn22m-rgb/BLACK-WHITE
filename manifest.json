@@ -1,0 +1,12 @@
+
+{
+  "name": "Karanlık Vadi",
+  "short_name": "Karanlık Vadi",
+  "description": "Karanlık Vadi - Yaratık Savaşı",
+  "start_url": "/BLACK-WHITE/",
+  "scope": "/BLACK-WHITE/",
+  "display": "standalone",
+  "background_color": "#0b0a14",
+  "theme_color": "#0b0a14",
+  "orientation": "landscape"
+}
