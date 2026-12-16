@@ -268,4 +268,15 @@ m.querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{const id=b.dataset.x;if
 m.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{if(S.gold>=POT){S.gold-=POT;S.pots++;save();menu()}});
 $('a1').onclick=start;$('a2').onclick=()=>{view='home';menu()}}
 menu();requestAnimationFrame(loop);
+ 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register(
+      "/BLACK-WHITE/service-worker.js"
+    ).catch(console.error);
+  });
+}
+</script>
+
 </script></body></html>
